@@ -1,0 +1,120 @@
+/* Mobile-first styles for Create Food form */
+.cf-page {
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.cf-form {
+  width: 100%;
+  max-width: 760px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cf-title {
+  margin: 0 0 12px 0;
+  font-size: 1.25rem;
+  color: var(--color-text);
+}
+
+.cf-label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.cf-label-text {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 6px;
+}
+
+.cf-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+  font-size: 0.95rem;
+  transition: box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.cf-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.06);
+}
+
+.cf-file {
+  padding: 8px 6px;
+}
+
+.cf-textarea { resize: vertical; }
+
+.cf-video-preview {
+  margin-bottom: 12px;
+}
+
+.cf-video-preview video {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  background: #000;
+}
+
+/* Dropzone styles */
+.cf-dropzone {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px;
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  cursor: pointer;
+}
+
+.cf-dropzone.dragging {
+  border-color: var(--color-accent);
+  background: rgba(37,99,235,0.03);
+}
+
+.cf-upload-icon {
+  color: var(--color-accent);
+  flex: 0 0 42px;
+}
+
+.cf-dropzone-text { color: var(--color-text-secondary); }
+.cf-dropzone-line { font-weight: 600; color: var(--color-text); }
+.cf-dropzone-sub { font-size: 0.85rem; margin-top: 3px; }
+
+.cf-file-hidden { display: none; }
+
+.cf-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.cf-btn-primary {
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 600;
+  transition: background var(--transition-base);
+}
+
+.cf-btn-primary:hover { background: var(--color-accent-hover); }
+
+/* Medium+ screens: slightly larger padding and form width */
+@media (min-width: 640px) {
+  .cf-form { padding: 20px; }
+  .cf-title { font-size: 1.5rem; }
+}

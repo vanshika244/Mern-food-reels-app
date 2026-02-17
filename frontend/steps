@@ -1,0 +1,11 @@
+/user/register form
+/user/login form
+
+/foodpartner/register form
+/foodpartner/login form
+
+for opening thisw folder in new tab->  code . -r
+
+for sending frontend req to backend api use- axios
+
+for sending req from one browser that is 5173 (frontend) to 3000(backend)->cors
